@@ -47,6 +47,8 @@ no paid model/API evaluation is enabled without a budget decision.
 
 ## Research records
 
+- [2026-11-30: patched rebuild and comparator upgrade requirements](research/2026-11-30.md)
+  — supersedes the old pgrx pin recommendation; count-aware SSD research limitations.
 - [2026-11-09: pgrx migration and joined-search controls](research/2026-11-09.md)
   — four incompatible interrupt calls in the beta migration; permission and multiplicity checks for pg_search.
 - [2026-11-02: native comparators and maintenance behavior](research/2026-11-02/README.md)
