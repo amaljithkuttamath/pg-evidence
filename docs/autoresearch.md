@@ -47,6 +47,8 @@ no paid model/API evaluation is enabled without a budget decision.
 
 ## Research records
 
+- [2026-12-07: search defaults and comparison metadata](research/2026-12-07.md)
+  — unreleased pgvector settings changes and the boundary of multi-vector compression research.
 - [2026-11-30: patched rebuild and comparator upgrade requirements](research/2026-11-30.md)
   — supersedes the old pgrx pin recommendation; count-aware SSD research limitations.
 - [2026-11-09: pgrx migration and joined-search controls](research/2026-11-09.md)
