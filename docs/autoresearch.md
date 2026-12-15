@@ -47,6 +47,8 @@ no paid model/API evaluation is enabled without a budget decision.
 
 ## Research records
 
+- [2026-12-14 filtered vector correctness](research/2026-12-14/README.md)
+  — runnable role and citation checks, pgvector 1.0 and pg_search 0.28.
 - [2026-12-07: search defaults and comparison metadata](research/2026-12-07.md)
   — unreleased pgvector settings changes and the boundary of multi-vector compression research.
 - [2026-11-30: patched rebuild and comparator upgrade requirements](research/2026-11-30.md)
