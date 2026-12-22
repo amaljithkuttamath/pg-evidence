@@ -47,6 +47,8 @@ no paid model/API evaluation is enabled without a budget decision.
 
 ## Research records
 
+- [2026-12-22 response budget boundaries](research/2026-12-22/README.md)
+  — equal byte limits can favor either arm even with identical citation IDs.
 - [2026-12-14 filtered vector correctness](research/2026-12-14/README.md)
   — runnable role and citation checks, pgvector 1.0 and pg_search 0.28.
 - [2026-12-07: search defaults and comparison metadata](research/2026-12-07.md)
