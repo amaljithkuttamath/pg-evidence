@@ -1,0 +1,67 @@
+{
+  "observed_on": "2026-11-30",
+  "releases": [
+    {
+      "project": "pgrx",
+      "tag": "v0.20.1",
+      "published_at": "2026-11-22T16:09:17Z",
+      "prerelease": false,
+      "url": "https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1"
+    },
+    {
+      "project": "pgrx",
+      "tag": "v0.19.5",
+      "published_at": "2026-11-22T15:44:45Z",
+      "prerelease": false,
+      "url": "https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.5"
+    },
+    {
+      "project": "pgrx",
+      "tag": "v0.20.0",
+      "published_at": "2026-11-12T18:37:46Z",
+      "prerelease": false,
+      "url": "https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.0"
+    },
+    {
+      "project": "pgrx",
+      "tag": "v0.19.4",
+      "published_at": "2026-11-12T18:05:01Z",
+      "prerelease": false,
+      "url": "https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.4"
+    },
+    {
+      "project": "pgsearch",
+      "tag": "v0.27.1",
+      "published_at": "2026-11-24T23:46:51Z",
+      "prerelease": false,
+      "url": "https://github.com/paradedb/paradedb/releases/tag/v0.27.1"
+    },
+    {
+      "project": "pgsearch",
+      "tag": "v0.27.0",
+      "published_at": "2026-11-19T06:41:47Z",
+      "prerelease": false,
+      "url": "https://github.com/paradedb/paradedb/releases/tag/v0.27.0"
+    },
+    {
+      "project": "pgsearch",
+      "tag": "v0.26.8",
+      "published_at": "2026-11-18T02:03:36Z",
+      "prerelease": false,
+      "url": "https://github.com/paradedb/paradedb/releases/tag/v0.26.8"
+    },
+    {
+      "project": "pgsearch",
+      "tag": "v0.26.7",
+      "published_at": "2026-11-16T18:32:41Z",
+      "prerelease": false,
+      "url": "https://github.com/paradedb/paradedb/releases/tag/v0.26.7"
+    }
+  ],
+  "pgvector_development_commit": "3f4f1be3560e0c645d7b0765f6b7f9ad91492148",
+  "pgvector_release": "0.8.7",
+  "pgvectorscale_release": "0.9.1",
+  "postgresql_release_notes": "https://www.postgresql.org/docs/release/18.7/",
+  "paper": "https://arxiv.org/html/2611.32908v1",
+  "limitations": "Release and source review; no upstream experiments reproduced. GitHub connector tags endpoint rejected; pgvector status read from changelog instead."
+}
