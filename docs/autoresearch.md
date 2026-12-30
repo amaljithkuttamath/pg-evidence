@@ -47,6 +47,8 @@ no paid model/API evaluation is enabled without a budget decision.
 
 ## Research records
 
+- [2026-12-30 literal response parity](research/2026-12-30/README.md)
+  — an opt-in SQL control matched raw responses and envelope errors on the December fixture.
 - [2026-12-22 response budget boundaries](research/2026-12-22/README.md)
   — equal byte limits can favor either arm even with identical citation IDs.
 - [2026-12-14 filtered vector correctness](research/2026-12-14/README.md)

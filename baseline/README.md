@@ -35,6 +35,11 @@ statements in the same `psql` session or script. Run the baseline under the same
 
 ## Known differences (not hidden)
 
+An [opt-in literal control](proposals/literal.sql) addresses response size for
+one unfiltered node on text-only collections. See the [paired and standalone
+checks](../docs/research/2026-12-30/README.md) for reproduction and limits.
+The differences below still apply to `wrapper.sql`.
+
 - Budget: the baseline reserves a fixed 256 bytes for the envelope instead of
   the extension's exact search, so it may keep fewer results near the limit; a
   budget below 256 returns NULL rather than SQLSTATE 54000.
